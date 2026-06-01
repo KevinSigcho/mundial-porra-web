@@ -1,0 +1,1527 @@
+{
+  "title": "Porra Mundial USA/MEX/CAN 2026",
+  "source": "Excel-Mundial-2026.xlsx / hoja Pool y WORLDCUP",
+  "timezone": "Europe/Madrid",
+  "groups": {
+    "A": [
+      "México",
+      "Sudáfrica",
+      "Corea del Sur",
+      "República Checa"
+    ],
+    "B": [
+      "Canadá",
+      "Bosnia y Herzegovina",
+      "Catar",
+      "Suiza"
+    ],
+    "C": [
+      "Brasil",
+      "Marruecos",
+      "Haití",
+      "Escocia"
+    ],
+    "D": [
+      "Estados Unidos",
+      "Paraguay",
+      "Australia",
+      "Turquía"
+    ],
+    "E": [
+      "Alemania",
+      "Curazao",
+      "Costa de Marfil",
+      "Ecuador"
+    ],
+    "F": [
+      "Países Bajos",
+      "Japón",
+      "Suecia",
+      "Túnez"
+    ],
+    "G": [
+      "Bélgica",
+      "Egipto",
+      "Irán",
+      "Nueva Zelanda"
+    ],
+    "H": [
+      "España",
+      "Cabo Verde",
+      "Arabia Saudita",
+      "Uruguay"
+    ],
+    "I": [
+      "Francia",
+      "Senegal",
+      "Irak",
+      "Noruega"
+    ],
+    "J": [
+      "Argentina",
+      "Argelia",
+      "Austria",
+      "Jordania"
+    ],
+    "K": [
+      "Portugal",
+      "RD Congo",
+      "Uzbekistán",
+      "Colombia"
+    ],
+    "L": [
+      "Inglaterra",
+      "Croacia",
+      "Ghana",
+      "Panamá"
+    ]
+  },
+  "matches": [
+    {
+      "id": 1,
+      "stage": "J1",
+      "stageName": "Jornada 1",
+      "phase": "groups",
+      "group": "A",
+      "dateTime": "2026-06-11T21:00:00+02:00",
+      "home": "México",
+      "away": "Sudáfrica",
+      "homeFlag": "🇲🇽",
+      "awayFlag": "🇿🇦"
+    },
+    {
+      "id": 2,
+      "stage": "J1",
+      "stageName": "Jornada 1",
+      "phase": "groups",
+      "group": "A",
+      "dateTime": "2026-06-12T04:00:00+02:00",
+      "home": "Corea del Sur",
+      "away": "República Checa",
+      "homeFlag": "🇰🇷",
+      "awayFlag": "🇨🇿"
+    },
+    {
+      "id": 3,
+      "stage": "J1",
+      "stageName": "Jornada 1",
+      "phase": "groups",
+      "group": "B",
+      "dateTime": "2026-06-12T21:00:00+02:00",
+      "home": "Canadá",
+      "away": "Bosnia y Herzegovina",
+      "homeFlag": "🇨🇦",
+      "awayFlag": "🇧🇦"
+    },
+    {
+      "id": 4,
+      "stage": "J1",
+      "stageName": "Jornada 1",
+      "phase": "groups",
+      "group": "D",
+      "dateTime": "2026-06-13T03:00:00+02:00",
+      "home": "Estados Unidos",
+      "away": "Paraguay",
+      "homeFlag": "🇺🇸",
+      "awayFlag": "🇵🇾"
+    },
+    {
+      "id": 5,
+      "stage": "J1",
+      "stageName": "Jornada 1",
+      "phase": "groups",
+      "group": "C",
+      "dateTime": "2026-06-14T03:00:00+02:00",
+      "home": "Haití",
+      "away": "Escocia",
+      "homeFlag": "🇭🇹",
+      "awayFlag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿"
+    },
+    {
+      "id": 6,
+      "stage": "J1",
+      "stageName": "Jornada 1",
+      "phase": "groups",
+      "group": "D",
+      "dateTime": "2026-06-14T06:00:00+02:00",
+      "home": "Australia",
+      "away": "Turquía",
+      "homeFlag": "🇦🇺",
+      "awayFlag": "🇹🇷"
+    },
+    {
+      "id": 7,
+      "stage": "J1",
+      "stageName": "Jornada 1",
+      "phase": "groups",
+      "group": "C",
+      "dateTime": "2026-06-14T00:00:00+02:00",
+      "home": "Brasil",
+      "away": "Marruecos",
+      "homeFlag": "🇧🇷",
+      "awayFlag": "🇲🇦"
+    },
+    {
+      "id": 8,
+      "stage": "J1",
+      "stageName": "Jornada 1",
+      "phase": "groups",
+      "group": "B",
+      "dateTime": "2026-06-13T21:00:00+02:00",
+      "home": "Catar",
+      "away": "Suiza",
+      "homeFlag": "🇶🇦",
+      "awayFlag": "🇨🇭"
+    },
+    {
+      "id": 9,
+      "stage": "J1",
+      "stageName": "Jornada 1",
+      "phase": "groups",
+      "group": "E",
+      "dateTime": "2026-06-15T01:00:00+02:00",
+      "home": "Costa de Marfil",
+      "away": "Ecuador",
+      "homeFlag": "🇨🇮",
+      "awayFlag": "🇪🇨"
+    },
+    {
+      "id": 10,
+      "stage": "J1",
+      "stageName": "Jornada 1",
+      "phase": "groups",
+      "group": "E",
+      "dateTime": "2026-06-14T19:00:00+02:00",
+      "home": "Alemania",
+      "away": "Curazao",
+      "homeFlag": "🇩🇪",
+      "awayFlag": "🇨🇼"
+    },
+    {
+      "id": 11,
+      "stage": "J1",
+      "stageName": "Jornada 1",
+      "phase": "groups",
+      "group": "F",
+      "dateTime": "2026-06-14T22:00:00+02:00",
+      "home": "Países Bajos",
+      "away": "Japón",
+      "homeFlag": "🇳🇱",
+      "awayFlag": "🇯🇵"
+    },
+    {
+      "id": 12,
+      "stage": "J1",
+      "stageName": "Jornada 1",
+      "phase": "groups",
+      "group": "F",
+      "dateTime": "2026-06-15T04:00:00+02:00",
+      "home": "Suecia",
+      "away": "Túnez",
+      "homeFlag": "🇸🇪",
+      "awayFlag": "🇹🇳"
+    },
+    {
+      "id": 13,
+      "stage": "J1",
+      "stageName": "Jornada 1",
+      "phase": "groups",
+      "group": "H",
+      "dateTime": "2026-06-16T00:00:00+02:00",
+      "home": "Arabia Saudita",
+      "away": "Uruguay",
+      "homeFlag": "🇸🇦",
+      "awayFlag": "🇺🇾"
+    },
+    {
+      "id": 14,
+      "stage": "J1",
+      "stageName": "Jornada 1",
+      "phase": "groups",
+      "group": "H",
+      "dateTime": "2026-06-15T18:00:00+02:00",
+      "home": "España",
+      "away": "Cabo Verde",
+      "homeFlag": "🇪🇸",
+      "awayFlag": "🇨🇻"
+    },
+    {
+      "id": 15,
+      "stage": "J1",
+      "stageName": "Jornada 1",
+      "phase": "groups",
+      "group": "G",
+      "dateTime": "2026-06-16T03:00:00+02:00",
+      "home": "Irán",
+      "away": "Nueva Zelanda",
+      "homeFlag": "🇮🇷",
+      "awayFlag": "🇳🇿"
+    },
+    {
+      "id": 16,
+      "stage": "J1",
+      "stageName": "Jornada 1",
+      "phase": "groups",
+      "group": "G",
+      "dateTime": "2026-06-15T21:00:00+02:00",
+      "home": "Bélgica",
+      "away": "Egipto",
+      "homeFlag": "🇧🇪",
+      "awayFlag": "🇪🇬"
+    },
+    {
+      "id": 17,
+      "stage": "J1",
+      "stageName": "Jornada 1",
+      "phase": "groups",
+      "group": "I",
+      "dateTime": "2026-06-16T21:00:00+02:00",
+      "home": "Francia",
+      "away": "Senegal",
+      "homeFlag": "🇫🇷",
+      "awayFlag": "🇸🇳"
+    },
+    {
+      "id": 18,
+      "stage": "J1",
+      "stageName": "Jornada 1",
+      "phase": "groups",
+      "group": "I",
+      "dateTime": "2026-06-17T00:00:00+02:00",
+      "home": "Irak",
+      "away": "Noruega",
+      "homeFlag": "🇮🇶",
+      "awayFlag": "🇳🇴"
+    },
+    {
+      "id": 19,
+      "stage": "J1",
+      "stageName": "Jornada 1",
+      "phase": "groups",
+      "group": "J",
+      "dateTime": "2026-06-17T03:00:00+02:00",
+      "home": "Argentina",
+      "away": "Argelia",
+      "homeFlag": "🇦🇷",
+      "awayFlag": "🇩🇿"
+    },
+    {
+      "id": 20,
+      "stage": "J1",
+      "stageName": "Jornada 1",
+      "phase": "groups",
+      "group": "J",
+      "dateTime": "2026-06-17T06:00:00+02:00",
+      "home": "Austria",
+      "away": "Jordania",
+      "homeFlag": "🇦🇹",
+      "awayFlag": "🇯🇴"
+    },
+    {
+      "id": 21,
+      "stage": "J1",
+      "stageName": "Jornada 1",
+      "phase": "groups",
+      "group": "L",
+      "dateTime": "2026-06-18T01:00:00+02:00",
+      "home": "Ghana",
+      "away": "Panamá",
+      "homeFlag": "🇬🇭",
+      "awayFlag": "🇵🇦"
+    },
+    {
+      "id": 22,
+      "stage": "J1",
+      "stageName": "Jornada 1",
+      "phase": "groups",
+      "group": "L",
+      "dateTime": "2026-06-17T22:00:00+02:00",
+      "home": "Inglaterra",
+      "away": "Croacia",
+      "homeFlag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "awayFlag": "🇭🇷"
+    },
+    {
+      "id": 23,
+      "stage": "J1",
+      "stageName": "Jornada 1",
+      "phase": "groups",
+      "group": "K",
+      "dateTime": "2026-06-17T19:00:00+02:00",
+      "home": "Portugal",
+      "away": "RD Congo",
+      "homeFlag": "🇵🇹",
+      "awayFlag": "🇨🇩"
+    },
+    {
+      "id": 24,
+      "stage": "J1",
+      "stageName": "Jornada 1",
+      "phase": "groups",
+      "group": "K",
+      "dateTime": "2026-06-18T04:00:00+02:00",
+      "home": "Uzbekistán",
+      "away": "Colombia",
+      "homeFlag": "🇺🇿",
+      "awayFlag": "🇨🇴"
+    },
+    {
+      "id": 25,
+      "stage": "J2",
+      "stageName": "Jornada 2",
+      "phase": "groups",
+      "group": "A",
+      "dateTime": "2026-06-18T18:00:00+02:00",
+      "home": "República Checa",
+      "away": "Sudáfrica",
+      "homeFlag": "🇨🇿",
+      "awayFlag": "🇿🇦"
+    },
+    {
+      "id": 26,
+      "stage": "J2",
+      "stageName": "Jornada 2",
+      "phase": "groups",
+      "group": "B",
+      "dateTime": "2026-06-18T21:00:00+02:00",
+      "home": "Suiza",
+      "away": "Bosnia y Herzegovina",
+      "homeFlag": "🇨🇭",
+      "awayFlag": "🇧🇦"
+    },
+    {
+      "id": 27,
+      "stage": "J2",
+      "stageName": "Jornada 2",
+      "phase": "groups",
+      "group": "B",
+      "dateTime": "2026-06-19T00:00:00+02:00",
+      "home": "Canadá",
+      "away": "Catar",
+      "homeFlag": "🇨🇦",
+      "awayFlag": "🇶🇦"
+    },
+    {
+      "id": 28,
+      "stage": "J2",
+      "stageName": "Jornada 2",
+      "phase": "groups",
+      "group": "A",
+      "dateTime": "2026-06-19T03:00:00+02:00",
+      "home": "México",
+      "away": "Corea del Sur",
+      "homeFlag": "🇲🇽",
+      "awayFlag": "🇰🇷"
+    },
+    {
+      "id": 29,
+      "stage": "J2",
+      "stageName": "Jornada 2",
+      "phase": "groups",
+      "group": "C",
+      "dateTime": "2026-06-20T02:30:00+02:00",
+      "home": "Brasil",
+      "away": "Haití",
+      "homeFlag": "🇧🇷",
+      "awayFlag": "🇭🇹"
+    },
+    {
+      "id": 30,
+      "stage": "J2",
+      "stageName": "Jornada 2",
+      "phase": "groups",
+      "group": "C",
+      "dateTime": "2026-06-20T00:00:00+02:00",
+      "home": "Escocia",
+      "away": "Marruecos",
+      "homeFlag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+      "awayFlag": "🇲🇦"
+    },
+    {
+      "id": 31,
+      "stage": "J2",
+      "stageName": "Jornada 2",
+      "phase": "groups",
+      "group": "D",
+      "dateTime": "2026-06-20T05:00:00+02:00",
+      "home": "Turquía",
+      "away": "Paraguay",
+      "homeFlag": "🇹🇷",
+      "awayFlag": "🇵🇾"
+    },
+    {
+      "id": 32,
+      "stage": "J2",
+      "stageName": "Jornada 2",
+      "phase": "groups",
+      "group": "D",
+      "dateTime": "2026-06-19T21:00:00+02:00",
+      "home": "Estados Unidos",
+      "away": "Australia",
+      "homeFlag": "🇺🇸",
+      "awayFlag": "🇦🇺"
+    },
+    {
+      "id": 33,
+      "stage": "J2",
+      "stageName": "Jornada 2",
+      "phase": "groups",
+      "group": "E",
+      "dateTime": "2026-06-20T22:00:00+02:00",
+      "home": "Alemania",
+      "away": "Costa de Marfil",
+      "homeFlag": "🇩🇪",
+      "awayFlag": "🇨🇮"
+    },
+    {
+      "id": 34,
+      "stage": "J2",
+      "stageName": "Jornada 2",
+      "phase": "groups",
+      "group": "E",
+      "dateTime": "2026-06-21T02:00:00+02:00",
+      "home": "Ecuador",
+      "away": "Curazao",
+      "homeFlag": "🇪🇨",
+      "awayFlag": "🇨🇼"
+    },
+    {
+      "id": 35,
+      "stage": "J2",
+      "stageName": "Jornada 2",
+      "phase": "groups",
+      "group": "F",
+      "dateTime": "2026-06-20T19:00:00+02:00",
+      "home": "Países Bajos",
+      "away": "Suecia",
+      "homeFlag": "🇳🇱",
+      "awayFlag": "🇸🇪"
+    },
+    {
+      "id": 36,
+      "stage": "J2",
+      "stageName": "Jornada 2",
+      "phase": "groups",
+      "group": "F",
+      "dateTime": "2026-06-21T06:00:00+02:00",
+      "home": "Túnez",
+      "away": "Japón",
+      "homeFlag": "🇹🇳",
+      "awayFlag": "🇯🇵"
+    },
+    {
+      "id": 37,
+      "stage": "J2",
+      "stageName": "Jornada 2",
+      "phase": "groups",
+      "group": "H",
+      "dateTime": "2026-06-22T00:00:00+02:00",
+      "home": "Uruguay",
+      "away": "Cabo Verde",
+      "homeFlag": "🇺🇾",
+      "awayFlag": "🇨🇻"
+    },
+    {
+      "id": 38,
+      "stage": "J2",
+      "stageName": "Jornada 2",
+      "phase": "groups",
+      "group": "H",
+      "dateTime": "2026-06-21T18:00:00+02:00",
+      "home": "España",
+      "away": "Arabia Saudita",
+      "homeFlag": "🇪🇸",
+      "awayFlag": "🇸🇦"
+    },
+    {
+      "id": 39,
+      "stage": "J2",
+      "stageName": "Jornada 2",
+      "phase": "groups",
+      "group": "G",
+      "dateTime": "2026-06-21T21:00:00+02:00",
+      "home": "Bélgica",
+      "away": "Irán",
+      "homeFlag": "🇧🇪",
+      "awayFlag": "🇮🇷"
+    },
+    {
+      "id": 40,
+      "stage": "J2",
+      "stageName": "Jornada 2",
+      "phase": "groups",
+      "group": "G",
+      "dateTime": "2026-06-22T03:00:00+02:00",
+      "home": "Nueva Zelanda",
+      "away": "Egipto",
+      "homeFlag": "🇳🇿",
+      "awayFlag": "🇪🇬"
+    },
+    {
+      "id": 41,
+      "stage": "J2",
+      "stageName": "Jornada 2",
+      "phase": "groups",
+      "group": "I",
+      "dateTime": "2026-06-23T02:00:00+02:00",
+      "home": "Noruega",
+      "away": "Senegal",
+      "homeFlag": "🇳🇴",
+      "awayFlag": "🇸🇳"
+    },
+    {
+      "id": 42,
+      "stage": "J2",
+      "stageName": "Jornada 2",
+      "phase": "groups",
+      "group": "I",
+      "dateTime": "2026-06-22T23:00:00+02:00",
+      "home": "Francia",
+      "away": "Irak",
+      "homeFlag": "🇫🇷",
+      "awayFlag": "🇮🇶"
+    },
+    {
+      "id": 43,
+      "stage": "J2",
+      "stageName": "Jornada 2",
+      "phase": "groups",
+      "group": "J",
+      "dateTime": "2026-06-22T19:00:00+02:00",
+      "home": "Argentina",
+      "away": "Austria",
+      "homeFlag": "🇦🇷",
+      "awayFlag": "🇦🇹"
+    },
+    {
+      "id": 44,
+      "stage": "J2",
+      "stageName": "Jornada 2",
+      "phase": "groups",
+      "group": "J",
+      "dateTime": "2026-06-23T05:00:00+02:00",
+      "home": "Jordania",
+      "away": "Argelia",
+      "homeFlag": "🇯🇴",
+      "awayFlag": "🇩🇿"
+    },
+    {
+      "id": 45,
+      "stage": "J2",
+      "stageName": "Jornada 2",
+      "phase": "groups",
+      "group": "L",
+      "dateTime": "2026-06-23T22:00:00+02:00",
+      "home": "Inglaterra",
+      "away": "Ghana",
+      "homeFlag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "awayFlag": "🇬🇭"
+    },
+    {
+      "id": 46,
+      "stage": "J2",
+      "stageName": "Jornada 2",
+      "phase": "groups",
+      "group": "L",
+      "dateTime": "2026-06-24T01:00:00+02:00",
+      "home": "Panamá",
+      "away": "Croacia",
+      "homeFlag": "🇵🇦",
+      "awayFlag": "🇭🇷"
+    },
+    {
+      "id": 47,
+      "stage": "J2",
+      "stageName": "Jornada 2",
+      "phase": "groups",
+      "group": "K",
+      "dateTime": "2026-06-23T19:00:00+02:00",
+      "home": "Portugal",
+      "away": "Uzbekistán",
+      "homeFlag": "🇵🇹",
+      "awayFlag": "🇺🇿"
+    },
+    {
+      "id": 48,
+      "stage": "J2",
+      "stageName": "Jornada 2",
+      "phase": "groups",
+      "group": "K",
+      "dateTime": "2026-06-24T04:00:00+02:00",
+      "home": "Colombia",
+      "away": "RD Congo",
+      "homeFlag": "🇨🇴",
+      "awayFlag": "🇨🇩"
+    },
+    {
+      "id": 49,
+      "stage": "J3",
+      "stageName": "Jornada 3",
+      "phase": "groups",
+      "group": "C",
+      "dateTime": "2026-06-25T00:00:00+02:00",
+      "home": "Escocia",
+      "away": "Brasil",
+      "homeFlag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+      "awayFlag": "🇧🇷"
+    },
+    {
+      "id": 50,
+      "stage": "J3",
+      "stageName": "Jornada 3",
+      "phase": "groups",
+      "group": "C",
+      "dateTime": "2026-06-25T00:00:00+02:00",
+      "home": "Marruecos",
+      "away": "Haití",
+      "homeFlag": "🇲🇦",
+      "awayFlag": "🇭🇹"
+    },
+    {
+      "id": 51,
+      "stage": "J3",
+      "stageName": "Jornada 3",
+      "phase": "groups",
+      "group": "B",
+      "dateTime": "2026-06-24T21:00:00+02:00",
+      "home": "Suiza",
+      "away": "Canadá",
+      "homeFlag": "🇨🇭",
+      "awayFlag": "🇨🇦"
+    },
+    {
+      "id": 52,
+      "stage": "J3",
+      "stageName": "Jornada 3",
+      "phase": "groups",
+      "group": "B",
+      "dateTime": "2026-06-24T21:00:00+02:00",
+      "home": "Bosnia y Herzegovina",
+      "away": "Catar",
+      "homeFlag": "🇧🇦",
+      "awayFlag": "🇶🇦"
+    },
+    {
+      "id": 53,
+      "stage": "J3",
+      "stageName": "Jornada 3",
+      "phase": "groups",
+      "group": "A",
+      "dateTime": "2026-06-25T03:00:00+02:00",
+      "home": "República Checa",
+      "away": "México",
+      "homeFlag": "🇨🇿",
+      "awayFlag": "🇲🇽"
+    },
+    {
+      "id": 54,
+      "stage": "J3",
+      "stageName": "Jornada 3",
+      "phase": "groups",
+      "group": "A",
+      "dateTime": "2026-06-25T03:00:00+02:00",
+      "home": "Sudáfrica",
+      "away": "Corea del Sur",
+      "homeFlag": "🇿🇦",
+      "awayFlag": "🇰🇷"
+    },
+    {
+      "id": 55,
+      "stage": "J3",
+      "stageName": "Jornada 3",
+      "phase": "groups",
+      "group": "E",
+      "dateTime": "2026-06-25T22:00:00+02:00",
+      "home": "Curazao",
+      "away": "Costa de Marfil",
+      "homeFlag": "🇨🇼",
+      "awayFlag": "🇨🇮"
+    },
+    {
+      "id": 56,
+      "stage": "J3",
+      "stageName": "Jornada 3",
+      "phase": "groups",
+      "group": "E",
+      "dateTime": "2026-06-25T22:00:00+02:00",
+      "home": "Ecuador",
+      "away": "Alemania",
+      "homeFlag": "🇪🇨",
+      "awayFlag": "🇩🇪"
+    },
+    {
+      "id": 57,
+      "stage": "J3",
+      "stageName": "Jornada 3",
+      "phase": "groups",
+      "group": "F",
+      "dateTime": "2026-06-26T01:00:00+02:00",
+      "home": "Japón",
+      "away": "Suecia",
+      "homeFlag": "🇯🇵",
+      "awayFlag": "🇸🇪"
+    },
+    {
+      "id": 58,
+      "stage": "J3",
+      "stageName": "Jornada 3",
+      "phase": "groups",
+      "group": "F",
+      "dateTime": "2026-06-26T01:00:00+02:00",
+      "home": "Túnez",
+      "away": "Países Bajos",
+      "homeFlag": "🇹🇳",
+      "awayFlag": "🇳🇱"
+    },
+    {
+      "id": 59,
+      "stage": "J3",
+      "stageName": "Jornada 3",
+      "phase": "groups",
+      "group": "D",
+      "dateTime": "2026-06-26T04:00:00+02:00",
+      "home": "Turquía",
+      "away": "Estados Unidos",
+      "homeFlag": "🇹🇷",
+      "awayFlag": "🇺🇸"
+    },
+    {
+      "id": 60,
+      "stage": "J3",
+      "stageName": "Jornada 3",
+      "phase": "groups",
+      "group": "D",
+      "dateTime": "2026-06-26T04:00:00+02:00",
+      "home": "Paraguay",
+      "away": "Australia",
+      "homeFlag": "🇵🇾",
+      "awayFlag": "🇦🇺"
+    },
+    {
+      "id": 61,
+      "stage": "J3",
+      "stageName": "Jornada 3",
+      "phase": "groups",
+      "group": "I",
+      "dateTime": "2026-06-26T21:00:00+02:00",
+      "home": "Noruega",
+      "away": "Francia",
+      "homeFlag": "🇳🇴",
+      "awayFlag": "🇫🇷"
+    },
+    {
+      "id": 62,
+      "stage": "J3",
+      "stageName": "Jornada 3",
+      "phase": "groups",
+      "group": "I",
+      "dateTime": "2026-06-26T21:00:00+02:00",
+      "home": "Senegal",
+      "away": "Irak",
+      "homeFlag": "🇸🇳",
+      "awayFlag": "🇮🇶"
+    },
+    {
+      "id": 63,
+      "stage": "J3",
+      "stageName": "Jornada 3",
+      "phase": "groups",
+      "group": "G",
+      "dateTime": "2026-06-27T05:00:00+02:00",
+      "home": "Egipto",
+      "away": "Irán",
+      "homeFlag": "🇪🇬",
+      "awayFlag": "🇮🇷"
+    },
+    {
+      "id": 64,
+      "stage": "J3",
+      "stageName": "Jornada 3",
+      "phase": "groups",
+      "group": "G",
+      "dateTime": "2026-06-27T05:00:00+02:00",
+      "home": "Nueva Zelanda",
+      "away": "Bélgica",
+      "homeFlag": "🇳🇿",
+      "awayFlag": "🇧🇪"
+    },
+    {
+      "id": 65,
+      "stage": "J3",
+      "stageName": "Jornada 3",
+      "phase": "groups",
+      "group": "H",
+      "dateTime": "2026-06-27T02:00:00+02:00",
+      "home": "Cabo Verde",
+      "away": "Arabia Saudita",
+      "homeFlag": "🇨🇻",
+      "awayFlag": "🇸🇦"
+    },
+    {
+      "id": 66,
+      "stage": "J3",
+      "stageName": "Jornada 3",
+      "phase": "groups",
+      "group": "H",
+      "dateTime": "2026-06-27T02:00:00+02:00",
+      "home": "Uruguay",
+      "away": "España",
+      "homeFlag": "🇺🇾",
+      "awayFlag": "🇪🇸"
+    },
+    {
+      "id": 67,
+      "stage": "J3",
+      "stageName": "Jornada 3",
+      "phase": "groups",
+      "group": "L",
+      "dateTime": "2026-06-27T23:00:00+02:00",
+      "home": "Panamá",
+      "away": "Inglaterra",
+      "homeFlag": "🇵🇦",
+      "awayFlag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿"
+    },
+    {
+      "id": 68,
+      "stage": "J3",
+      "stageName": "Jornada 3",
+      "phase": "groups",
+      "group": "L",
+      "dateTime": "2026-06-27T23:00:00+02:00",
+      "home": "Croacia",
+      "away": "Ghana",
+      "homeFlag": "🇭🇷",
+      "awayFlag": "🇬🇭"
+    },
+    {
+      "id": 69,
+      "stage": "J3",
+      "stageName": "Jornada 3",
+      "phase": "groups",
+      "group": "J",
+      "dateTime": "2026-06-28T04:00:00+02:00",
+      "home": "Argelia",
+      "away": "Austria",
+      "homeFlag": "🇩🇿",
+      "awayFlag": "🇦🇹"
+    },
+    {
+      "id": 70,
+      "stage": "J3",
+      "stageName": "Jornada 3",
+      "phase": "groups",
+      "group": "J",
+      "dateTime": "2026-06-28T04:00:00+02:00",
+      "home": "Jordania",
+      "away": "Argentina",
+      "homeFlag": "🇯🇴",
+      "awayFlag": "🇦🇷"
+    },
+    {
+      "id": 71,
+      "stage": "J3",
+      "stageName": "Jornada 3",
+      "phase": "groups",
+      "group": "K",
+      "dateTime": "2026-06-28T01:30:00+02:00",
+      "home": "Colombia",
+      "away": "Portugal",
+      "homeFlag": "🇨🇴",
+      "awayFlag": "🇵🇹"
+    },
+    {
+      "id": 72,
+      "stage": "J3",
+      "stageName": "Jornada 3",
+      "phase": "groups",
+      "group": "K",
+      "dateTime": "2026-06-28T01:30:00+02:00",
+      "home": "RD Congo",
+      "away": "Uzbekistán",
+      "homeFlag": "🇨🇩",
+      "awayFlag": "🇺🇿"
+    },
+    {
+      "id": 73,
+      "stage": "1/16",
+      "stageName": "Dieciseisavos",
+      "phase": "knockout",
+      "group": null,
+      "dateTime": "2026-06-28T21:00:00+02:00",
+      "home": "2A",
+      "away": "2B",
+      "homeFlag": "",
+      "awayFlag": ""
+    },
+    {
+      "id": 74,
+      "stage": "None",
+      "stageName": "None",
+      "phase": "knockout",
+      "group": null,
+      "dateTime": "2026-06-29T22:30:00+02:00",
+      "home": "1E",
+      "away": "3ABCDF",
+      "homeFlag": "",
+      "awayFlag": ""
+    },
+    {
+      "id": 75,
+      "stage": "None",
+      "stageName": "None",
+      "phase": "knockout",
+      "group": null,
+      "dateTime": "2026-06-30T03:00:00+02:00",
+      "home": "1F",
+      "away": "2C",
+      "homeFlag": "",
+      "awayFlag": ""
+    },
+    {
+      "id": 76,
+      "stage": "None",
+      "stageName": "None",
+      "phase": "knockout",
+      "group": null,
+      "dateTime": "2026-06-29T19:00:00+02:00",
+      "home": "1C",
+      "away": "2F",
+      "homeFlag": "",
+      "awayFlag": ""
+    },
+    {
+      "id": 77,
+      "stage": "None",
+      "stageName": "None",
+      "phase": "knockout",
+      "group": null,
+      "dateTime": "2026-06-30T23:00:00+02:00",
+      "home": "1I",
+      "away": "3CDFGH",
+      "homeFlag": "",
+      "awayFlag": ""
+    },
+    {
+      "id": 78,
+      "stage": "None",
+      "stageName": "None",
+      "phase": "knockout",
+      "group": null,
+      "dateTime": "2026-06-30T19:00:00+02:00",
+      "home": "2E",
+      "away": "2I",
+      "homeFlag": "",
+      "awayFlag": ""
+    },
+    {
+      "id": 79,
+      "stage": "None",
+      "stageName": "None",
+      "phase": "knockout",
+      "group": null,
+      "dateTime": "2026-07-01T03:00:00+02:00",
+      "home": "1A",
+      "away": "3CEFHI",
+      "homeFlag": "",
+      "awayFlag": ""
+    },
+    {
+      "id": 80,
+      "stage": "None",
+      "stageName": "None",
+      "phase": "knockout",
+      "group": null,
+      "dateTime": "2026-07-01T18:00:00+02:00",
+      "home": "1L",
+      "away": "3EHIJK",
+      "homeFlag": "",
+      "awayFlag": ""
+    },
+    {
+      "id": 81,
+      "stage": "None",
+      "stageName": "None",
+      "phase": "knockout",
+      "group": null,
+      "dateTime": "2026-07-02T02:00:00+02:00",
+      "home": "1D",
+      "away": "3BEFIJ",
+      "homeFlag": "",
+      "awayFlag": ""
+    },
+    {
+      "id": 82,
+      "stage": "None",
+      "stageName": "None",
+      "phase": "knockout",
+      "group": null,
+      "dateTime": "2026-07-01T22:00:00+02:00",
+      "home": "1G",
+      "away": "3AEHIJ",
+      "homeFlag": "",
+      "awayFlag": ""
+    },
+    {
+      "id": 83,
+      "stage": "None",
+      "stageName": "None",
+      "phase": "knockout",
+      "group": null,
+      "dateTime": "2026-07-03T01:00:00+02:00",
+      "home": "2K",
+      "away": "2L",
+      "homeFlag": "",
+      "awayFlag": ""
+    },
+    {
+      "id": 84,
+      "stage": "None",
+      "stageName": "None",
+      "phase": "knockout",
+      "group": null,
+      "dateTime": "2026-07-02T21:00:00+02:00",
+      "home": "1H",
+      "away": "2J",
+      "homeFlag": "",
+      "awayFlag": ""
+    },
+    {
+      "id": 85,
+      "stage": "None",
+      "stageName": "None",
+      "phase": "knockout",
+      "group": null,
+      "dateTime": "2026-07-03T05:00:00+02:00",
+      "home": "1B",
+      "away": "3EFGIJ",
+      "homeFlag": "",
+      "awayFlag": ""
+    },
+    {
+      "id": 86,
+      "stage": "None",
+      "stageName": "None",
+      "phase": "knockout",
+      "group": null,
+      "dateTime": "2026-07-04T00:00:00+02:00",
+      "home": "1J",
+      "away": "2H",
+      "homeFlag": "",
+      "awayFlag": ""
+    },
+    {
+      "id": 87,
+      "stage": "None",
+      "stageName": "None",
+      "phase": "knockout",
+      "group": null,
+      "dateTime": "2026-07-04T03:30:00+02:00",
+      "home": "1K",
+      "away": "3DEIJL",
+      "homeFlag": "",
+      "awayFlag": ""
+    },
+    {
+      "id": 88,
+      "stage": "None",
+      "stageName": "None",
+      "phase": "knockout",
+      "group": null,
+      "dateTime": "2026-07-03T20:00:00+02:00",
+      "home": "2D",
+      "away": "2G",
+      "homeFlag": "",
+      "awayFlag": ""
+    },
+    {
+      "id": 89,
+      "stage": "None",
+      "stageName": "None",
+      "phase": "knockout",
+      "group": null,
+      "dateTime": "2026-07-04T23:00:00+02:00",
+      "home": "W74",
+      "away": "W77",
+      "homeFlag": "",
+      "awayFlag": ""
+    },
+    {
+      "id": 90,
+      "stage": "1/8",
+      "stageName": "Octavos",
+      "phase": "knockout",
+      "group": null,
+      "dateTime": "2026-07-04T19:00:00+02:00",
+      "home": "W73",
+      "away": "W75",
+      "homeFlag": "",
+      "awayFlag": ""
+    },
+    {
+      "id": 91,
+      "stage": "None",
+      "stageName": "None",
+      "phase": "knockout",
+      "group": null,
+      "dateTime": "2026-07-05T22:00:00+02:00",
+      "home": "W76",
+      "away": "W78",
+      "homeFlag": "",
+      "awayFlag": ""
+    },
+    {
+      "id": 92,
+      "stage": "None",
+      "stageName": "None",
+      "phase": "knockout",
+      "group": null,
+      "dateTime": "2026-07-06T02:00:00+02:00",
+      "home": "W79",
+      "away": "W80",
+      "homeFlag": "",
+      "awayFlag": ""
+    },
+    {
+      "id": 93,
+      "stage": "None",
+      "stageName": "None",
+      "phase": "knockout",
+      "group": null,
+      "dateTime": "2026-07-06T21:00:00+02:00",
+      "home": "W83",
+      "away": "W84",
+      "homeFlag": "",
+      "awayFlag": ""
+    },
+    {
+      "id": 94,
+      "stage": "None",
+      "stageName": "None",
+      "phase": "knockout",
+      "group": null,
+      "dateTime": "2026-07-07T02:00:00+02:00",
+      "home": "W81",
+      "away": "W82",
+      "homeFlag": "",
+      "awayFlag": ""
+    },
+    {
+      "id": 95,
+      "stage": "None",
+      "stageName": "None",
+      "phase": "knockout",
+      "group": null,
+      "dateTime": "2026-07-07T18:00:00+02:00",
+      "home": "W86",
+      "away": "W88",
+      "homeFlag": "",
+      "awayFlag": ""
+    },
+    {
+      "id": 96,
+      "stage": "None",
+      "stageName": "None",
+      "phase": "knockout",
+      "group": null,
+      "dateTime": "2026-07-07T22:00:00+02:00",
+      "home": "W85",
+      "away": "W87",
+      "homeFlag": "",
+      "awayFlag": ""
+    },
+    {
+      "id": 97,
+      "stage": "1/4",
+      "stageName": "Cuartos",
+      "phase": "knockout",
+      "group": null,
+      "dateTime": "2026-07-09T22:00:00+02:00",
+      "home": "W89",
+      "away": "W90",
+      "homeFlag": "",
+      "awayFlag": ""
+    },
+    {
+      "id": 98,
+      "stage": "None",
+      "stageName": "None",
+      "phase": "knockout",
+      "group": null,
+      "dateTime": "2026-07-10T21:00:00+02:00",
+      "home": "W93",
+      "away": "W94",
+      "homeFlag": "",
+      "awayFlag": ""
+    },
+    {
+      "id": 99,
+      "stage": "None",
+      "stageName": "None",
+      "phase": "knockout",
+      "group": null,
+      "dateTime": "2026-07-11T23:00:00+02:00",
+      "home": "W91",
+      "away": "W92",
+      "homeFlag": "",
+      "awayFlag": ""
+    },
+    {
+      "id": 100,
+      "stage": "None",
+      "stageName": "None",
+      "phase": "knockout",
+      "group": null,
+      "dateTime": "2026-07-12T03:00:00+02:00",
+      "home": "W95",
+      "away": "W96",
+      "homeFlag": "",
+      "awayFlag": ""
+    },
+    {
+      "id": 101,
+      "stage": "1/2",
+      "stageName": "Semifinales",
+      "phase": "knockout",
+      "group": null,
+      "dateTime": "2026-07-14T21:00:00+02:00",
+      "home": "W97",
+      "away": "W98",
+      "homeFlag": "",
+      "awayFlag": ""
+    },
+    {
+      "id": 102,
+      "stage": "None",
+      "stageName": "None",
+      "phase": "knockout",
+      "group": null,
+      "dateTime": "2026-07-15T21:00:00+02:00",
+      "home": "W99",
+      "away": "W100",
+      "homeFlag": "",
+      "awayFlag": ""
+    },
+    {
+      "id": 103,
+      "stage": "3-4",
+      "stageName": "3º y 4º puesto",
+      "phase": "knockout",
+      "group": null,
+      "dateTime": "2026-07-18T23:00:00+02:00",
+      "home": "L101",
+      "away": "L102",
+      "homeFlag": "",
+      "awayFlag": ""
+    },
+    {
+      "id": 104,
+      "stage": "F",
+      "stageName": "Final",
+      "phase": "knockout",
+      "group": null,
+      "dateTime": "2026-07-19T21:00:00+02:00",
+      "home": "W101",
+      "away": "W102",
+      "homeFlag": "",
+      "awayFlag": ""
+    }
+  ],
+  "qualificationSlots": [
+    {
+      "code": "2A",
+      "label": "Dieciseisavofinalista"
+    },
+    {
+      "code": "1C",
+      "label": "Dieciseisavofinalista"
+    },
+    {
+      "code": "1E",
+      "label": "Dieciseisavofinalista"
+    },
+    {
+      "code": "1F",
+      "label": "Dieciseisavofinalista"
+    },
+    {
+      "code": "2E",
+      "label": "Dieciseisavofinalista"
+    },
+    {
+      "code": "1I",
+      "label": "Dieciseisavofinalista"
+    },
+    {
+      "code": "1A",
+      "label": "Dieciseisavofinalista"
+    },
+    {
+      "code": "1L",
+      "label": "Dieciseisavofinalista"
+    },
+    {
+      "code": "1G",
+      "label": "Dieciseisavofinalista"
+    },
+    {
+      "code": "1D",
+      "label": "Dieciseisavofinalista"
+    },
+    {
+      "code": "1H",
+      "label": "Dieciseisavofinalista"
+    },
+    {
+      "code": "2K",
+      "label": "Dieciseisavofinalista"
+    },
+    {
+      "code": "1B",
+      "label": "Dieciseisavofinalista"
+    },
+    {
+      "code": "2D",
+      "label": "Dieciseisavofinalista"
+    },
+    {
+      "code": "1J",
+      "label": "Dieciseisavofinalista"
+    },
+    {
+      "code": "1K",
+      "label": "Dieciseisavofinalista"
+    },
+    {
+      "code": "2B",
+      "label": "Dieciseisavofinalista"
+    },
+    {
+      "code": "2F",
+      "label": "Dieciseisavofinalista"
+    },
+    {
+      "code": "3ABCDF",
+      "label": "Dieciseisavofinalista"
+    },
+    {
+      "code": "2C",
+      "label": "Dieciseisavofinalista"
+    },
+    {
+      "code": "2I",
+      "label": "Dieciseisavofinalista"
+    },
+    {
+      "code": "3CDFGH",
+      "label": "Dieciseisavofinalista"
+    },
+    {
+      "code": "3CEFHI",
+      "label": "Dieciseisavofinalista"
+    },
+    {
+      "code": "3EHIJK",
+      "label": "Dieciseisavofinalista"
+    },
+    {
+      "code": "3AEHIJ",
+      "label": "Dieciseisavofinalista"
+    },
+    {
+      "code": "3BEFIJ",
+      "label": "Dieciseisavofinalista"
+    },
+    {
+      "code": "2J",
+      "label": "Dieciseisavofinalista"
+    },
+    {
+      "code": "2L",
+      "label": "Dieciseisavofinalista"
+    },
+    {
+      "code": "3EFGIJ",
+      "label": "Dieciseisavofinalista"
+    },
+    {
+      "code": "2G",
+      "label": "Dieciseisavofinalista"
+    },
+    {
+      "code": "2H",
+      "label": "Dieciseisavofinalista"
+    },
+    {
+      "code": "3DEIJL",
+      "label": "Dieciseisavofinalista"
+    }
+  ],
+  "thirdPlaceSlotCodes": [
+    "3ABCDF",
+    "3AEHIJ",
+    "3BEFIJ",
+    "3CDFGH",
+    "3CEFHI",
+    "3DEIJL",
+    "3EFGIJ",
+    "3EHIJK"
+  ],
+  "honors": [
+    {
+      "key": "champion",
+      "label": "🥇Campeón",
+      "default": "WF"
+    },
+    {
+      "key": "runnerUp",
+      "label": "🥈Subcampeón",
+      "default": "LF"
+    },
+    {
+      "key": "thirdPlace",
+      "label": "🥉3º puesto",
+      "default": "W34"
+    },
+    {
+      "key": "goldenBoot",
+      "label": "Bota de Oro  (máximo goleador)",
+      "default": "Escribe un jugador"
+    },
+    {
+      "key": "silverBoot",
+      "label": "Bota de Plata (2º máximo goleador)",
+      "default": "Escribe un jugador"
+    },
+    {
+      "key": "bronzeBoot",
+      "label": "Bota de Bronce (3º máximo goleador)",
+      "default": "Escribe un jugador"
+    },
+    {
+      "key": "goldenBall",
+      "label": "Balón de Oro  (mejor jugador)",
+      "default": "Escribe un jugador"
+    },
+    {
+      "key": "silverBall",
+      "label": "Balón de Plata (2º mejor jugador)",
+      "default": "Escribe un jugador"
+    },
+    {
+      "key": "bronzeBall",
+      "label": "Balón de Bronce (3º mejor jugador)",
+      "default": "Escribe un jugador"
+    }
+  ],
+  "scoringRules": {
+    "exactScore": 3,
+    "correctOutcome": 1,
+    "knockoutWinner": 2,
+    "groupExactPosition": 2,
+    "qualifiedExactTeam": 2,
+    "champion": 8,
+    "runnerUp": 5,
+    "thirdPlace": 4,
+    "award": 3
+  }
+}

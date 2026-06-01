@@ -1,0 +1,11 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "FUNCTIONS_WORKER_RUNTIME": "node",
+    "ADMIN_CODE": "admin-local",
+    "PUBLIC_JOIN_CODE": "amigos2026",
+    "TOKEN_SECRET": "local-dev-secret-change-me",
+    "TABLE_NAME": "MundialPorra",
+    "LOCAL_STORE_PATH": "../.local-store.json"
+  }
+}

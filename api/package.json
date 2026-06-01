@@ -1,0 +1,15 @@
+{
+  "name": "mundial-porra-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "main": "src/functions/*.js",
+  "scripts": {
+    "start": "func start",
+    "check": "node --check src/functions/http.js && node --check src/lib/scoring.js && node --check src/lib/storage.js"
+  },
+  "dependencies": {
+    "@azure/functions": "latest",
+    "@azure/data-tables": "latest"
+  }
+}
